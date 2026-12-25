@@ -2,7 +2,7 @@
 
 <p align="center"><b>Automation Systems Engineering Technology @ McMaster · Co-founder, Astrix Solutions · Incoming DevOps Co-op</b></p>
 
-<p align="center">Engineering student working across hardware and software: PLCs, CAD and test procedures from my mechanical engineering co-op, and AI agents, n8n workflows and Next.js sites through Astrix Solutions.</p>
+<p align="center">I build AI systems and automations: AI agents, RAG pipelines and workflows that connect tools and APIs. I work with Claude Code, MCP and n8n, and my focus is the AI and software side of automation engineering.</p>
 
 <p align="center"><a href="https://www.musaimran.com">Website</a> · <a href="https://linkedin.com/in/musaimran06">LinkedIn</a> · <a href="mailto:musaimr06@gmail.com">Email</a></p>
 
