@@ -10,7 +10,7 @@
 
 ## Next: DevOps Co-op at Jack & Jill Health
 
-Joining the development team at a Canadian telehealth company in January 2027, in a fully remote role through August 2027. I will write, test and maintain code for web and mobile app features, working in agile sprints with code reviews.
+Joining the development team at a Canadian telehealth company in a fully remote role, starting January 2027. I will write, test and maintain code for web and mobile app features, working in agile sprints with code reviews.
 
 ## Experience
 
